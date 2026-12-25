@@ -1,0 +1,328 @@
+{
+ "schema": "nightshift-daily-radar/1",
+ "date": "2026-12-25",
+ "generatedAt": "2026-12-25T01:30:53",
+ "collected": 219,
+ "rawCount": 219,
+ "counts": {
+  "A": 12,
+  "B": 97,
+  "C": 110
+ },
+ "topA": [
+  {
+   "rank": 1,
+   "tier": "A",
+   "fullName": "K-Dense-AI/scientific-agent-skills",
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+   "stars": 61637,
+   "license": "mit",
+   "language": "Python",
+   "score": 65.7,
+   "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
+   "tags": [
+    "Python",
+    "活跃≤3天",
+    "关键词命中",
+    "多源上榜",
+    "宽松许可",
+    "返榜"
+   ],
+   "signals": [
+    "push<=3d",
+    "kw6",
+    "multi4",
+    "permissive",
+    "seen"
+   ]
+  },
+  {
+   "rank": 2,
+   "tier": "A",
+   "fullName": "tt-a1i/archify",
+   "url": "https://github.com/tt-a1i/archify",
+   "stars": 113871,
+   "license": "apache-2.0",
+   "language": "JavaScript",
+   "score": 61.0,
+   "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+   "tags": [
+    "JavaScript",
+    "活跃≤3天",
+    "关键词命中",
+    "多源上榜",
+    "宽松许可",
+    "返榜"
+   ],
+   "signals": [
+    "push<=3d",
+    "kw5",
+    "multi2",
+    "permissive",
+    "seen"
+   ]
+  },
+  {
+   "rank": 3,
+   "tier": "A",
+   "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "stars": 169480,
+   "license": "unknown",
+   "language": "Python",
+   "score": 60.0,
+   "description": "",
+   "tags": [
+    "Python",
+    "活跃≤3天",
+    "关键词命中",
+    "多源上榜",
+    "网页源",
+    "星标增长"
+   ],
+   "signals": [
+    "push<=3d",
+    "kw1",
+    "multi3",
+    "web-src",
+    "regrow0->169480"
+   ]
+  },
+  {
+   "rank": 4,
+   "tier": "A",
+   "fullName": "google-gemini/demolab",
+   "url": "https://github.com/google-gemini/demolab",
+   "stars": 9140,
+   "license": "unknown",
+   "language": "JavaScript",
+   "score": 58.8,
+   "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+   "tags": [
+    "JavaScript",
+    "活跃≤3天",
+    "关键词命中",
+    "多源上榜",
+    "网页源"
+   ],
+   "signals": [
+    "push<=3d",
+    "kw3",
+    "multi2",
+    "web-src"
+   ]
+  },
+  {
+   "rank": 5,
+   "tier": "A",
+   "fullName": "VoltAgent/claude-code-skills",
+   "url": "https://github.com/VoltAgent/claude-code-skills",
+   "stars": 38538,
+   "license": "mit",
+   "language": "",
+   "score": 58.5,
+   "description": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
+   "tags": [
+    "活跃≤3天",
+    "关键词命中",
+    "多源上榜",
+    "宽松许可",
+    "返榜"
+   ],
+   "signals": [
+    "push<=3d",
+    "kw6",
+    "multi2",
+    "permissive",
+    "seen"
+   ]
+  },
+  {
+   "rank": 6,
+   "tier": "A",
+   "fullName": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "stars": 210210,
+   "license": "unknown",
+   "language": "TypeScript",
+   "score": 56.0,
+   "description": "",
+   "tags": [
+    "TypeScript",
+    "活跃≤3天",
+    "多源上榜",
+    "网页源",
+    "星标增长"
+   ],
+   "signals": [
+    "push<=3d",
+    "multi3",
+    "web-src",
+    "regrow0->210210"
+   ]
+  },
+  {
+   "rank": 7,
+   "tier": "A",
+   "fullName": "earendil-works/pi",
+   "url": "https://github.com/earendil-works/pi",
+   "stars": 129250,
+   "license": "unknown",
+   "language": "TypeScript",
+   "score": 56.0,
+   "description": "",
+   "tags": [
+    "TypeScript",
+    "活跃≤3天",
+    "多源上榜",
+    "网页源",
+    "星标增长"
+   ],
+   "signals": [
+    "push<=3d",
+    "multi3",
+    "web-src",
+    "regrow0->129250"
+   ]
+  },
+  {
+   "rank": 8,
+   "tier": "A",
+   "fullName": "coreyhaines31/marketingskills",
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "stars": 68268,
+   "license": "mit",
+   "language": "JavaScript",
+   "score": 56.0,
+   "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+   "tags": [
+    "JavaScript",
+    "活跃≤3天",
+    "关键词命中",
+    "多源上榜",
+    "宽松许可",
+    "返榜"
+   ],
+   "signals": [
+    "push<=3d",
+    "kw4",
+    "multi2",
+    "permissive",
+    "seen"
+   ]
+  },
+  {
+   "rank": 9,
+   "tier": "A",
+   "fullName": "wshobson/agents",
+   "url": "https://github.com/wshobson/agents",
+   "stars": 44086,
+   "license": "mit",
+   "language": "Python",
+   "score": 55.9,
+   "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
+   "tags": [
+    "Python",
+    "活跃≤3天",
+    "关键词命中",
+    "宽松许可",
+    "返榜"
+   ],
+   "signals": [
+    "push<=3d",
+    "kw8",
+    "permissive",
+    "seen"
+   ]
+  },
+  {
+   "rank": 10,
+   "tier": "A",
+   "fullName": "MengTo/Skills",
+   "url": "https://github.com/MengTo/Skills",
+   "stars": 13868,
+   "license": "mit",
+   "language": "HTML",
+   "score": 55.9,
+   "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+   "tags": [
+    "HTML",
+    "活跃≤3天",
+    "关键词命中",
+    "多源上榜",
+    "宽松许可",
+    "返榜"
+   ],
+   "signals": [
+    "push<=3d",
+    "kw6",
+    "multi2",
+    "permissive",
+    "seen"
+   ]
+  },
+  {
+   "rank": 11,
+   "tier": "A",
+   "fullName": "davila7/claude-code-templates",
+   "url": "https://github.com/davila7/claude-code-templates",
+   "stars": 35206,
+   "license": "mit",
+   "language": "Python",
+   "score": 55.3,
+   "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
+   "tags": [
+    "Python",
+    "活跃≤3天",
+    "关键词命中",
+    "宽松许可",
+    "返榜"
+   ],
+   "signals": [
+    "push<=3d",
+    "kw6",
+    "permissive",
+    "seen"
+   ]
+  },
+  {
+   "rank": 12,
+   "tier": "A",
+   "fullName": "alchaincyf/huashu-design",
+   "url": "https://github.com/alchaincyf/huashu-design",
+   "stars": 32799,
+   "license": "mit",
+   "language": "HTML",
+   "score": 55.1,
+   "description": "Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent",
+   "tags": [
+    "HTML",
+    "活跃≤3天",
+    "关键词命中",
+    "宽松许可",
+    "返榜"
+   ],
+   "signals": [
+    "push<=3d",
+    "kw5",
+    "permissive",
+    "seen"
+   ]
+  }
+ ],
+ "topB": [],
+ "delivered": [
+  {
+   "name": "captionfit",
+   "url": "https://github.com/uppercrusteve/captionfit"
+  },
+  {
+   "name": "jobgap",
+   "url": "https://github.com/uppercrusteve/jobgap"
+  },
+  {
+   "name": "pricelift",
+   "url": "https://github.com/uppercrusteve/pricelift"
+  }
+ ]
+}
