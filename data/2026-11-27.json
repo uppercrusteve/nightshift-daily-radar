@@ -1,0 +1,280 @@
+{
+ "schema": "nightshift-daily-radar/1",
+ "date": "2026-11-27",
+ "generatedAt": "2026-11-27T02:20:33",
+ "collected": 138,
+ "rawCount": 138,
+ "counts": {
+  "A": 3,
+  "B": 59,
+  "C": 76
+ },
+ "topA": [
+  {
+   "rank": 1,
+   "tier": "A",
+   "fullName": "elementalsouls/Claude-BugHunter",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "stars": 24185,
+   "license": "mit",
+   "language": "Python",
+   "score": 63.3,
+   "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+   "tags": [
+    "Python",
+    "活跃≤3天",
+    "关键词命中",
+    "多源上榜",
+    "宽松许可",
+    "网页源",
+    "返榜"
+   ],
+   "signals": [
+    "push<=3d",
+    "kw3",
+    "multi4",
+    "permissive",
+    "web-src",
+    "seen"
+   ]
+  },
+  {
+   "rank": 2,
+   "tier": "A",
+   "fullName": "K-Dense-AI/scientific-agent-skills",
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+   "stars": 58567,
+   "license": "mit",
+   "language": "Python",
+   "score": 56.6,
+   "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
+   "tags": [
+    "Python",
+    "活跃≤3天",
+    "关键词命中",
+    "宽松许可",
+    "返榜"
+   ],
+   "signals": [
+    "push<=3d",
+    "kw6",
+    "permissive",
+    "seen"
+   ]
+  },
+  {
+   "rank": 3,
+   "tier": "A",
+   "fullName": "davila7/claude-code-templates",
+   "url": "https://github.com/davila7/claude-code-templates",
+   "stars": 34223,
+   "license": "mit",
+   "language": "Python",
+   "score": 55.2,
+   "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
+   "tags": [
+    "Python",
+    "活跃≤3天",
+    "关键词命中",
+    "宽松许可",
+    "返榜"
+   ],
+   "signals": [
+    "push<=3d",
+    "kw6",
+    "permissive",
+    "seen"
+   ]
+  }
+ ],
+ "topB": [
+  {
+   "rank": 1,
+   "tier": "B",
+   "fullName": "alirezarezvani/claude-skills",
+   "url": "https://github.com/alirezarezvani/claude-skills",
+   "stars": 30530,
+   "license": "mit",
+   "language": "Python",
+   "score": 54.9,
+   "description": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.",
+   "tags": [
+    "Python",
+    "活跃≤3天",
+    "关键词命中",
+    "宽松许可",
+    "返榜"
+   ],
+   "signals": [
+    "push<=3d",
+    "kw7",
+    "permissive",
+    "seen"
+   ]
+  },
+  {
+   "rank": 2,
+   "tier": "B",
+   "fullName": "MengTo/Skills",
+   "url": "https://github.com/MengTo/Skills",
+   "stars": 8366,
+   "license": "mit",
+   "language": "HTML",
+   "score": 54.5,
+   "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
+   "tags": [
+    "HTML",
+    "活跃≤3天",
+    "关键词命中",
+    "多源上榜",
+    "宽松许可",
+    "返榜"
+   ],
+   "signals": [
+    "push<=3d",
+    "kw6",
+    "multi2",
+    "permissive",
+    "seen"
+   ]
+  },
+  {
+   "rank": 3,
+   "tier": "B",
+   "fullName": "HKUDS/CLI-Anything",
+   "url": "https://github.com/HKUDS/CLI-Anything",
+   "stars": 66199,
+   "license": "apache-2.0",
+   "language": "Python",
+   "score": 53.9,
+   "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+   "tags": [
+    "Python",
+    "活跃≤14天",
+    "关键词命中",
+    "多源上榜",
+    "宽松许可",
+    "网页源",
+    "返榜"
+   ],
+   "signals": [
+    "push<=14d",
+    "kw1",
+    "multi4",
+    "permissive",
+    "web-src",
+    "seen"
+   ]
+  },
+  {
+   "rank": 4,
+   "tier": "B",
+   "fullName": "cathrynlavery/diagram-design",
+   "url": "https://github.com/cathrynlavery/diagram-design",
+   "stars": 73682,
+   "license": "mit",
+   "language": "HTML",
+   "score": 52.2,
+   "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+   "tags": [
+    "HTML",
+    "活跃≤3天",
+    "关键词命中",
+    "多源上榜",
+    "宽松许可",
+    "返榜"
+   ],
+   "signals": [
+    "push<=3d",
+    "kw3",
+    "multi2",
+    "permissive",
+    "seen"
+   ]
+  },
+  {
+   "rank": 5,
+   "tier": "B",
+   "fullName": "addyosmani/agent-skills",
+   "url": "https://github.com/addyosmani/agent-skills",
+   "stars": 120566,
+   "license": "mit",
+   "language": "JavaScript",
+   "score": 50.0,
+   "description": "Production-grade engineering skills for AI coding agents.",
+   "tags": [
+    "JavaScript",
+    "活跃≤3天",
+    "关键词命中",
+    "宽松许可",
+    "返榜"
+   ],
+   "signals": [
+    "push<=3d",
+    "kw3",
+    "permissive",
+    "seen"
+   ]
+  },
+  {
+   "rank": 6,
+   "tier": "B",
+   "fullName": "cursor/plugins",
+   "url": "https://github.com/cursor/plugins",
+   "stars": 19720,
+   "license": "unknown",
+   "language": "TypeScript",
+   "score": 49.8,
+   "description": "",
+   "tags": [
+    "TypeScript",
+    "活跃≤3天",
+    "关键词命中",
+    "多源上榜",
+    "网页源",
+    "返榜"
+   ],
+   "signals": [
+    "push<=3d",
+    "kw2",
+    "multi3",
+    "web-src",
+    "seen"
+   ]
+  },
+  {
+   "rank": 7,
+   "tier": "B",
+   "fullName": "NVIDIA/skills",
+   "url": "https://github.com/NVIDIA/skills",
+   "stars": 4164,
+   "license": "apache-2.0",
+   "language": "Python",
+   "score": 49.7,
+   "description": "Agent Skills and plugins for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG workflows end to end.",
+   "tags": [
+    "Python",
+    "活跃≤3天",
+    "关键词命中",
+    "宽松许可",
+    "返榜"
+   ],
+   "signals": [
+    "push<=3d",
+    "kw7",
+    "permissive",
+    "seen"
+   ]
+  }
+ ],
+ "delivered": [
+  {
+   "name": "entry-lint",
+   "url": "https://github.com/uppercrusteve/entry-lint"
+  },
+  {
+   "name": "manifest-lint",
+   "url": "https://github.com/uppercrusteve/manifest-lint"
+  }
+ ]
+}
