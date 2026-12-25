@@ -37,7 +37,7 @@ REPO_FULL_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_.-]{0,99}/[A-Za-z0-9][A-Za-z0
 GITHUB_REPO_URL_RE = re.compile(
     r"^https://github\.com/([A-Za-z0-9][A-Za-z0-9_.-]{0,99})/([A-Za-z0-9][A-Za-z0-9_.-]{0,99})/?$"
 )
-LINK_TARGET_RE = re.compile(r"\]\(([^()\s]+)\)")
+LINK_TARGET_RE = re.compile(r"(?<!\\)\]\(([^()\s]+)\)")
 SIGNAL_RE = re.compile(r"^[a-z0-9<>=_.\-]{1,32}$")
 LICENSE_RE = re.compile(r"^[a-z0-9.+-]{1,30}$")
 TAG_RE = re.compile(r"^[0-9A-Za-z\u4e00-\u9fff+#._≤×\- ]{1,24}$")
@@ -57,6 +57,9 @@ FORBIDDEN = [
     ("auth-header", re.compile(r"(?i)\b(?:authorization\s*[:=]\s*(?:basic|bearer|token)\s+\S+|bearer\s+[A-Za-z0-9._~+/=-]{12,})")),
     ("credential-url", re.compile(r"https?://[^/\s:@]+:[^/\s@]+@")),
     ("email", re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")),
+    # Only flag script/data URI shapes inside link or HTML-attribute contexts, so ordinary
+    # prose such as "JavaScript: The Good Parts" in an upstream description is not rejected.
+    ("script-url-scheme", re.compile(r"(?i)(?:(?<!\\)\]\(\s*(?:javascript|vbscript|data):|(?:href|src)\s*=\s*[\"']?\s*(?:javascript|vbscript|data):)")),
 ]
 
 
@@ -76,8 +79,10 @@ def _read_text(path: Path) -> str:
     return path.read_bytes().decode("utf-8")
 
 
-def scan_forbidden(label: str, text: str, errors: list[str]) -> None:
+def scan_forbidden(label: str, text: str, errors: list[str], *, skip: tuple[str, ...] = ()) -> None:
     for name, rx in FORBIDDEN:
+        if name in skip:
+            continue
         match = rx.search(text)
         if match:
             snippet = match.group(0).replace("\n", " ")[:60]
@@ -539,7 +544,10 @@ def validate_repo(root: Path) -> tuple[list[str], str]:
         if text is not None:
             scan_forbidden(d_label, text, errors)
         if date in data_texts:
-            scan_forbidden(j_label, data_texts[date], errors)
+            # data/*.json holds plain-text descriptions, not rendered Markdown: a literal
+            # "[x](javascript:...)" inside a JSON string is inert data, while README/digests
+            # are still checked for script-URL shapes after Markdown escaping.
+            scan_forbidden(j_label, data_texts[date], errors, skip=("script-url-scheme",))
         if data is not None:
             validate_data(j_label, date, data, errors)
             if isinstance(data, dict):
