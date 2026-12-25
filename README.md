@@ -6,13 +6,13 @@
 >
 > **非官方 GitHub 项目；评分只是启发式信号，不是推荐、质量认证或背书。**
 
-## 最新一期：2026-11-28
+## 最新一期：2026-11-29
 
-采集 **138** 条，分层 **A 2 · B 56 · C 80**；A 档最高分 **63.3**，由 [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) 拿下。
+采集 **217** 条，分层 **A 11 · B 98 · C 108**；A 档最高分 **68.8**，由 [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) 拿下。
 
-- 阅读完整一期：[digests/2026-11-28.md](digests/2026-11-28.md)
-- 结构化数据：[data/2026-11-28.json](data/2026-11-28.json)
-- 今日夜班独立交付：[agentrun](https://github.com/uppercrusteve/agentrun) · [counter-cover](https://github.com/uppercrusteve/counter-cover)
+- 阅读完整一期：[digests/2026-11-29.md](digests/2026-11-29.md)
+- 结构化数据：[data/2026-11-29.json](data/2026-11-29.json)
+- 今日夜班独立交付：[digest-provenance](https://github.com/uppercrusteve/digest-provenance) · [skillcast](https://github.com/uppercrusteve/skillcast)
 
 ### Top picks
 
@@ -20,21 +20,23 @@ A 档最多 20 条，按分数从高到低；A 档不足 10 条时用 B 档头�
 
 | # | 仓库 | ★ | License | 分数 | 档 | 描述摘要 |
 | ---: | --- | ---: | --- | ---: | --- | --- |
-| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 24,185 | mit | 63.3 | A | A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 sla… |
-| 2 | [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | 34,223 | mit | 55.2 | A | Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks,… |
-| 3 | [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 30,530 | mit | 54.9 | B | 410 Claude Code skills &amp; agent skills &amp; plugins (120+ Agents, custom commands, 410+ skill… |
-| 4 | [MengTo/Skills](https://github.com/MengTo/Skills) | 8,366 | mit | 54.5 | B | Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding… |
-| 5 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | 66,199 | apache-2.0 | 53.9 | B | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/ |
-| 6 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 58,567 | mit | 52.6 | B | Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by… |
-| 7 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 73,682 | mit | 52.2 | B | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Q… |
-| 8 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 120,566 | mit | 50.0 | B | Production-grade engineering skills for AI coding agents. |
-| 9 | [cursor/plugins](https://github.com/cursor/plugins) | 19,720 | unknown | 49.8 | B | — |
-| 10 | [NVIDIA/skills](https://github.com/NVIDIA/skills) | 4,164 | apache-2.0 | 49.7 | B | Agent Skills and plugins for NVIDIA products — install into Claude Code, Codex, and other… |
+| 1 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | 13,819 | apache-2.0 | 68.8 | A | A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows… |
+| 2 | [wshobson/agents](https://github.com/wshobson/agents) | 43,001 | mit | 67.8 | A | Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antig… |
+| 3 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 26,993 | mit | 63.6 | A | A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 sla… |
+| 4 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 58,798 | mit | 61.6 | A | Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by… |
+| 5 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 76,714 | mit | 61.3 | A | AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and t… |
+| 6 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 101,185 | apache-2.0 | 61.0 | A | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagr… |
+| 7 | [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 30,615 | mit | 57.9 | A | 410 Claude Code skills &amp; agent skills &amp; plugins (120+ Agents, custom commands, 410+ skill… |
+| 8 | [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | 1,587 | mit | 57.2 | A | 100x is a skill by a former Cursor engineer that turns prompts into formally verified, pr… |
+| 9 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 63,149 | mit | 55.8 | A | Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and gro… |
+| 10 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 74,818 | mit | 55.2 | A | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Q… |
+| 11 | [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | 34,249 | mit | 55.2 | A | Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks,… |
 
 ## 历史每日目录
 
 | 日期 | 采集 | A | B | C | 最高分 | 榜首 |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
+| [2026-11-29](digests/2026-11-29.md) | 217 | 11 | 98 | 108 | 68.8 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) |
 | [2026-11-28](digests/2026-11-28.md) | 138 | 2 | 56 | 80 | 63.3 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) |
 | [2026-11-27](digests/2026-11-27.md) | 138 | 3 | 59 | 76 | 63.3 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) |
 | [2026-11-26](digests/2026-11-26.md) | 216 | 10 | 94 | 112 | 65.6 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) |
