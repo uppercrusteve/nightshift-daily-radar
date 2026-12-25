@@ -6,13 +6,13 @@
 >
 > **非官方 GitHub 项目；评分只是启发式信号，不是推荐、质量认证或背书。**
 
-## 最新一期：2026-12-23
+## 最新一期：2026-12-24
 
-采集 **205** 条，分层 **A 12 · B 95 · C 98**；A 档最高分 **65.7**，由 [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) 拿下。
+采集 **220** 条，分层 **A 12 · B 92 · C 116**；A 档最高分 **65.7**，由 [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) 拿下。
 
-- 阅读完整一期：[digests/2026-12-23.md](digests/2026-12-23.md)
-- 结构化数据：[data/2026-12-23.json](data/2026-12-23.json)
-- 今日夜班独立交付：[har2client](https://github.com/uppercrusteve/har2client) · [jumpfit](https://github.com/uppercrusteve/jumpfit) · [skilldisclose](https://github.com/uppercrusteve/skilldisclose)
+- 阅读完整一期：[digests/2026-12-24.md](digests/2026-12-24.md)
+- 结构化数据：[data/2026-12-24.json](data/2026-12-24.json)
+- 今日夜班独立交付：[agentready](https://github.com/uppercrusteve/agentready) · [answerfirst](https://github.com/uppercrusteve/answerfirst) · [coldcheck](https://github.com/uppercrusteve/coldcheck)
 
 ### Top picks
 
@@ -20,23 +20,24 @@ A 档最多 20 条，按分数从高到低；A 档不足 10 条时用 B 档头�
 
 | # | 仓库 | ★ | License | 分数 | 档 | 描述摘要 |
 | ---: | --- | ---: | --- | ---: | --- | --- |
-| 1 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 61,379 | mit | 65.7 | A | Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by… |
-| 2 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | 7,530 | unknown | 61.3 | A | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Curs… |
-| 3 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 113,363 | apache-2.0 | 61.0 | A | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagr… |
-| 4 | [google/skills](https://github.com/google/skills) | 26,660 | unknown | 60.6 | A | — |
-| 5 | [Motionsites-AI/walk-in-skill](https://github.com/Motionsites-AI/walk-in-skill) | 174 | mit | 59.5 | A | Walk-In Skill: make your AI agent build websites people walk into. A free skill for Claud… |
-| 6 | [MengTo/Skills](https://github.com/MengTo/Skills) | 13,072 | mit | 58.7 | A | Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding… |
-| 7 | [VoltAgent/claude-code-skills](https://github.com/VoltAgent/claude-code-skills) | 38,485 | mit | 58.5 | A | Claude Code skills: a curated collection of 1000+ agent skills from official dev teams an… |
-| 8 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | 8,250 | unknown | 57.5 | A | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and… |
-| 9 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 67,826 | mit | 56.0 | A | Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and gro… |
-| 10 | [wshobson/agents](https://github.com/wshobson/agents) | 44,038 | mit | 55.9 | A | Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antig… |
-| 11 | [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | 35,176 | mit | 55.3 | A | Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks,… |
-| 12 | [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | 32,701 | mit | 55.1 | A | Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX… |
+| 1 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 61,508 | mit | 65.7 | A | Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by… |
+| 2 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 54,633 | mit | 61.4 | A | 3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core a… |
+| 3 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 113,641 | apache-2.0 | 61.0 | A | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagr… |
+| 4 | [Motionsites-AI/walk-in-skill](https://github.com/Motionsites-AI/walk-in-skill) | 211 | mit | 60.0 | A | Walk-In Skill: make your AI agent build websites people walk into. A free skill for Claud… |
+| 5 | [MengTo/Skills](https://github.com/MengTo/Skills) | 13,551 | mit | 58.8 | A | Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding… |
+| 6 | [valvo2999/claude-jailbreak](https://github.com/valvo2999/claude-jailbreak) | 129 | mit | 58.7 | A | A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, pr… |
+| 7 | [VoltAgent/claude-code-skills](https://github.com/VoltAgent/claude-code-skills) | 38,512 | mit | 58.5 | A | Claude Code skills: a curated collection of 1000+ agent skills from official dev teams an… |
+| 8 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | 10,540 | unknown | 58.1 | A | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and… |
+| 9 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 68,017 | mit | 56.0 | A | Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and gro… |
+| 10 | [wshobson/agents](https://github.com/wshobson/agents) | 44,061 | mit | 55.9 | A | Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antig… |
+| 11 | [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | 35,199 | mit | 55.3 | A | Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks,… |
+| 12 | [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | 32,737 | mit | 55.1 | A | Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX… |
 
 ## 历史每日目录
 
 | 日期 | 采集 | A | B | C | 最高分 | 榜首 |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
+| [2026-12-24](digests/2026-12-24.md) | 220 | 12 | 92 | 116 | 65.7 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) |
 | [2026-12-23](digests/2026-12-23.md) | 205 | 12 | 95 | 98 | 65.7 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) |
 | [2026-12-22](digests/2026-12-22.md) | 219 | 14 | 101 | 104 | 68.6 | [MengTo/Skills](https://github.com/MengTo/Skills) |
 | [2026-12-12](digests/2026-12-12.md) | 220 | 13 | 106 | 101 | 61.7 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) |
