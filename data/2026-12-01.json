@@ -1,0 +1,280 @@
+{
+ "schema": "nightshift-daily-radar/1",
+ "date": "2026-12-01",
+ "generatedAt": "2026-12-01T02:20:36",
+ "collected": 217,
+ "rawCount": 217,
+ "counts": {
+  "A": 10,
+  "B": 105,
+  "C": 102
+ },
+ "topA": [
+  {
+   "rank": 1,
+   "tier": "A",
+   "fullName": "K-Dense-AI/scientific-agent-skills",
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+   "stars": 59060,
+   "license": "mit",
+   "language": "Python",
+   "score": 65.6,
+   "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
+   "tags": [
+    "Python",
+    "活跃≤3天",
+    "关键词命中",
+    "多源上榜",
+    "宽松许可",
+    "返榜"
+   ],
+   "signals": [
+    "push<=3d",
+    "kw6",
+    "multi4",
+    "permissive",
+    "seen"
+   ]
+  },
+  {
+   "rank": 2,
+   "tier": "A",
+   "fullName": "elementalsouls/Claude-BugHunter",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "stars": 29772,
+   "license": "mit",
+   "language": "Python",
+   "score": 63.8,
+   "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+   "tags": [
+    "Python",
+    "活跃≤3天",
+    "关键词命中",
+    "多源上榜",
+    "宽松许可",
+    "网页源",
+    "返榜"
+   ],
+   "signals": [
+    "push<=3d",
+    "kw3",
+    "multi5",
+    "permissive",
+    "web-src",
+    "seen"
+   ]
+  },
+  {
+   "rank": 3,
+   "tier": "A",
+   "fullName": "wshobson/agents",
+   "url": "https://github.com/wshobson/agents",
+   "stars": 43083,
+   "license": "mit",
+   "language": "Python",
+   "score": 61.8,
+   "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
+   "tags": [
+    "Python",
+    "活跃≤3天",
+    "关键词命中",
+    "多源上榜",
+    "宽松许可",
+    "返榜"
+   ],
+   "signals": [
+    "push<=3d",
+    "kw8",
+    "multi3",
+    "permissive",
+    "seen"
+   ]
+  },
+  {
+   "rank": 4,
+   "tier": "A",
+   "fullName": "tt-a1i/archify",
+   "url": "https://github.com/tt-a1i/archify",
+   "stars": 101718,
+   "license": "apache-2.0",
+   "language": "JavaScript",
+   "score": 61.0,
+   "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+   "tags": [
+    "JavaScript",
+    "活跃≤3天",
+    "关键词命中",
+    "多源上榜",
+    "宽松许可",
+    "返榜"
+   ],
+   "signals": [
+    "push<=3d",
+    "kw5",
+    "multi2",
+    "permissive",
+    "seen"
+   ]
+  },
+  {
+   "rank": 5,
+   "tier": "A",
+   "fullName": "itsthecsguy/ratchet",
+   "url": "https://github.com/itsthecsguy/ratchet",
+   "stars": 183,
+   "license": "mit",
+   "language": "Rust",
+   "score": 59.6,
+   "description": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
+   "tags": [
+    "Rust",
+    "活跃≤3天",
+    "新仓",
+    "关键词命中",
+    "宽松许可"
+   ],
+   "signals": [
+    "push<=3d",
+    "new",
+    "kw5",
+    "permissive"
+   ]
+  },
+  {
+   "rank": 6,
+   "tier": "A",
+   "fullName": "skillland-io/skills",
+   "url": "https://github.com/skillland-io/skills",
+   "stars": 157,
+   "license": "mit",
+   "language": "",
+   "score": 59.2,
+   "description": "Agent skills that validate, fix and build SKILL.md files with the Skillland validator. For Claude Code, Codex and Cursor.",
+   "tags": [
+    "活跃≤3天",
+    "新仓",
+    "关键词命中",
+    "宽松许可"
+   ],
+   "signals": [
+    "push<=3d",
+    "new",
+    "kw7",
+    "permissive"
+   ]
+  },
+  {
+   "rank": 7,
+   "tier": "A",
+   "fullName": "google-labs-code/stitch-skills",
+   "url": "https://github.com/google-labs-code/stitch-skills",
+   "stars": 14763,
+   "license": "apache-2.0",
+   "language": "TypeScript",
+   "score": 59.0,
+   "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+   "tags": [
+    "TypeScript",
+    "活跃≤3天",
+    "关键词命中",
+    "多源上榜",
+    "宽松许可",
+    "返榜"
+   ],
+   "signals": [
+    "push<=3d",
+    "kw6",
+    "multi3",
+    "permissive",
+    "seen"
+   ]
+  },
+  {
+   "rank": 8,
+   "tier": "A",
+   "fullName": "alirezarezvani/claude-skills",
+   "url": "https://github.com/alirezarezvani/claude-skills",
+   "stars": 30697,
+   "license": "mit",
+   "language": "Python",
+   "score": 57.9,
+   "description": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.",
+   "tags": [
+    "Python",
+    "活跃≤3天",
+    "关键词命中",
+    "多源上榜",
+    "宽松许可",
+    "返榜"
+   ],
+   "signals": [
+    "push<=3d",
+    "kw7",
+    "multi2",
+    "permissive",
+    "seen"
+   ]
+  },
+  {
+   "rank": 9,
+   "tier": "A",
+   "fullName": "cathrynlavery/diagram-design",
+   "url": "https://github.com/cathrynlavery/diagram-design",
+   "stars": 76044,
+   "license": "mit",
+   "language": "HTML",
+   "score": 55.3,
+   "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+   "tags": [
+    "HTML",
+    "活跃≤3天",
+    "关键词命中",
+    "多源上榜",
+    "宽松许可",
+    "返榜"
+   ],
+   "signals": [
+    "push<=3d",
+    "kw3",
+    "multi3",
+    "permissive",
+    "seen"
+   ]
+  },
+  {
+   "rank": 10,
+   "tier": "A",
+   "fullName": "davila7/claude-code-templates",
+   "url": "https://github.com/davila7/claude-code-templates",
+   "stars": 34483,
+   "license": "mit",
+   "language": "Python",
+   "score": 55.2,
+   "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
+   "tags": [
+    "Python",
+    "活跃≤3天",
+    "关键词命中",
+    "宽松许可",
+    "返榜"
+   ],
+   "signals": [
+    "push<=3d",
+    "kw6",
+    "permissive",
+    "seen"
+   ]
+  }
+ ],
+ "topB": [],
+ "delivered": [
+  {
+   "name": "endpoint-contract",
+   "url": "https://github.com/uppercrusteve/endpoint-contract"
+  },
+  {
+   "name": "nocover-diff",
+   "url": "https://github.com/uppercrusteve/nocover-diff"
+  }
+ ]
+}

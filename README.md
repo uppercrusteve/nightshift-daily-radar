@@ -6,13 +6,13 @@
 >
 > **非官方 GitHub 项目；评分只是启发式信号，不是推荐、质量认证或背书。**
 
-## 最新一期：2026-11-29
+## 最新一期：2026-12-01
 
-采集 **217** 条，分层 **A 11 · B 98 · C 108**；A 档最高分 **68.8**，由 [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) 拿下。
+采集 **217** 条，分层 **A 10 · B 105 · C 102**；A 档最高分 **65.6**，由 [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) 拿下。
 
-- 阅读完整一期：[digests/2026-11-29.md](digests/2026-11-29.md)
-- 结构化数据：[data/2026-11-29.json](data/2026-11-29.json)
-- 今日夜班独立交付：[digest-provenance](https://github.com/uppercrusteve/digest-provenance) · [skillcast](https://github.com/uppercrusteve/skillcast)
+- 阅读完整一期：[digests/2026-12-01.md](digests/2026-12-01.md)
+- 结构化数据：[data/2026-12-01.json](data/2026-12-01.json)
+- 今日夜班独立交付：[endpoint-contract](https://github.com/uppercrusteve/endpoint-contract) · [nocover-diff](https://github.com/uppercrusteve/nocover-diff)
 
 ### Top picks
 
@@ -20,22 +20,22 @@ A 档最多 20 条，按分数从高到低；A 档不足 10 条时用 B 档头�
 
 | # | 仓库 | ★ | License | 分数 | 档 | 描述摘要 |
 | ---: | --- | ---: | --- | ---: | --- | --- |
-| 1 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | 13,819 | apache-2.0 | 68.8 | A | A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows… |
-| 2 | [wshobson/agents](https://github.com/wshobson/agents) | 43,001 | mit | 67.8 | A | Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antig… |
-| 3 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 26,993 | mit | 63.6 | A | A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 sla… |
-| 4 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 58,798 | mit | 61.6 | A | Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by… |
-| 5 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 76,714 | mit | 61.3 | A | AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and t… |
-| 6 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 101,185 | apache-2.0 | 61.0 | A | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagr… |
-| 7 | [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 30,615 | mit | 57.9 | A | 410 Claude Code skills &amp; agent skills &amp; plugins (120+ Agents, custom commands, 410+ skill… |
-| 8 | [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | 1,587 | mit | 57.2 | A | 100x is a skill by a former Cursor engineer that turns prompts into formally verified, pr… |
-| 9 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 63,149 | mit | 55.8 | A | Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and gro… |
-| 10 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 74,818 | mit | 55.2 | A | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Q… |
-| 11 | [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | 34,249 | mit | 55.2 | A | Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks,… |
+| 1 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 59,060 | mit | 65.6 | A | Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by… |
+| 2 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 29,772 | mit | 63.8 | A | A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 sla… |
+| 3 | [wshobson/agents](https://github.com/wshobson/agents) | 43,083 | mit | 61.8 | A | Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antig… |
+| 4 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 101,718 | apache-2.0 | 61.0 | A | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagr… |
+| 5 | [itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet) | 183 | mit | 59.6 | A | Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into determinis… |
+| 6 | [skillland-io/skills](https://github.com/skillland-io/skills) | 157 | mit | 59.2 | A | Agent skills that validate, fix and build SKILL.md files with the Skillland validator. Fo… |
+| 7 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | 14,763 | apache-2.0 | 59.0 | A | A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows… |
+| 8 | [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 30,697 | mit | 57.9 | A | 410 Claude Code skills &amp; agent skills &amp; plugins (120+ Agents, custom commands, 410+ skill… |
+| 9 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 76,044 | mit | 55.3 | A | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Q… |
+| 10 | [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | 34,483 | mit | 55.2 | A | Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks,… |
 
 ## 历史每日目录
 
 | 日期 | 采集 | A | B | C | 最高分 | 榜首 |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
+| [2026-12-01](digests/2026-12-01.md) | 217 | 10 | 105 | 102 | 65.6 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) |
 | [2026-11-29](digests/2026-11-29.md) | 217 | 11 | 98 | 108 | 68.8 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) |
 | [2026-11-28](digests/2026-11-28.md) | 138 | 2 | 56 | 80 | 63.3 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) |
 | [2026-11-27](digests/2026-11-27.md) | 138 | 3 | 59 | 76 | 63.3 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) |
