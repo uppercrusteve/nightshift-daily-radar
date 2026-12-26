@@ -6,13 +6,13 @@
 >
 > **非官方 GitHub 项目；评分只是启发式信号，不是推荐、质量认证或背书。**
 
-## 最新一期：2026-12-26
+## 最新一期：2026-12-27
 
-采集 **205** 条，分层 **A 6 · B 106 · C 93**；A 档最高分 **61.7**，由 [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) 拿下。
+采集 **219** 条，分层 **A 7 · B 105 · C 107**；A 档最高分 **61.7**，由 [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) 拿下。
 
-- 阅读完整一期：[digests/2026-12-26.md](digests/2026-12-26.md)
-- 结构化数据：[data/2026-12-26.json](data/2026-12-26.json)
-- 今日夜班独立交付：[bvhcheck](https://github.com/uppercrusteve/bvhcheck) · [diffscope](https://github.com/uppercrusteve/diffscope) · [slocredit](https://github.com/uppercrusteve/slocredit)
+- 阅读完整一期：[digests/2026-12-27.md](digests/2026-12-27.md)
+- 结构化数据：[data/2026-12-27.json](data/2026-12-27.json)
+- 今日夜班独立交付：无记录
 
 ### Top picks
 
@@ -20,21 +20,22 @@ A 档最多 20 条，按分数从高到低；A 档不足 10 条时用 B 档头�
 
 | # | 仓库 | ★ | License | 分数 | 档 | 描述摘要 |
 | ---: | --- | ---: | --- | ---: | --- | --- |
-| 1 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 61,718 | mit | 61.7 | A | Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by… |
-| 2 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 114,053 | apache-2.0 | 61.0 | A | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagr… |
-| 3 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 68,424 | mit | 56.0 | A | Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and gro… |
-| 4 | [wshobson/agents](https://github.com/wshobson/agents) | 44,110 | mit | 55.9 | A | Marketplace of plugins, agents, skills, and commands for Claude Code, Codex, Cursor, Open… |
-| 5 | [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | 35,227 | mit | 55.3 | A | Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks,… |
-| 6 | [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | 32,834 | mit | 55.1 | A | Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX… |
-| 7 | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | 28,796 | mit | 54.8 | B | Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work… |
-| 8 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 61,172 | apache-2.0 | 54.7 | B | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code revie… |
-| 9 | [margaretthompson1990/claude-code-skills](https://github.com/margaretthompson1990/claude-code-skills) | 268 | other | 54.6 | B | For developers using Claude Code, Claude Code Skills is a skill pack that adds reusable s… |
-| 10 | [VoltAgent/claude-code-skills](https://github.com/VoltAgent/claude-code-skills) | 38,572 | mit | 54.5 | B | Claude Code skills: a curated collection of 1000+ agent skills from official dev teams an… |
+| 1 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 61,817 | mit | 61.7 | A | Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by… |
+| 2 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 114,345 | apache-2.0 | 61.0 | A | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagr… |
+| 3 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 68,599 | mit | 56.0 | A | Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and gro… |
+| 4 | [wshobson/agents](https://github.com/wshobson/agents) | 44,134 | mit | 55.9 | A | Marketplace of plugins, agents, skills, and commands for Claude Code, Codex, Cursor, Open… |
+| 5 | [margaretthompson1990/claude-code-skills](https://github.com/margaretthompson1990/claude-code-skills) | 369 | other | 55.4 | A | For developers using Claude Code, Claude Code Skills is a skill pack that adds reusable s… |
+| 6 | [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | 35,242 | mit | 55.3 | A | Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks,… |
+| 7 | [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | 32,868 | mit | 55.1 | A | Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX… |
+| 8 | [gwevans/skills](https://github.com/gwevans/skills) | 663 | mit | 54.9 | B | Skills for coding agents |
+| 9 | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | 28,814 | mit | 54.8 | B | Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work… |
+| 10 | [VoltAgent/claude-code-skills](https://github.com/VoltAgent/claude-code-skills) | 38,602 | mit | 54.5 | B | Claude Code skills: a curated collection of 1000+ agent skills from official dev teams an… |
 
 ## 历史每日目录
 
 | 日期 | 采集 | A | B | C | 最高分 | 榜首 |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
+| [2026-12-27](digests/2026-12-27.md) | 219 | 7 | 105 | 107 | 61.7 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) |
 | [2026-12-26](digests/2026-12-26.md) | 205 | 6 | 106 | 93 | 61.7 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) |
 | [2026-12-25](digests/2026-12-25.md) | 219 | 12 | 97 | 110 | 65.7 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) |
 | [2026-12-24](digests/2026-12-24.md) | 220 | 12 | 92 | 116 | 65.7 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) |
