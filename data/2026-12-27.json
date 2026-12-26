@@ -261,5 +261,18 @@
    ]
   }
  ],
- "delivered": []
+ "delivered": [
+  {
+   "name": "cmdguard",
+   "url": "https://github.com/uppercrusteve/cmdguard"
+  },
+  {
+   "name": "gedcomcheck",
+   "url": "https://github.com/uppercrusteve/gedcomcheck"
+  },
+  {
+   "name": "runwaycalc",
+   "url": "https://github.com/uppercrusteve/runwaycalc"
+  }
+ ]
 }

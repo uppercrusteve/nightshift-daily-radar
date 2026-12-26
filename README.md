@@ -12,7 +12,7 @@
 
 - 阅读完整一期：[digests/2026-12-27.md](digests/2026-12-27.md)
 - 结构化数据：[data/2026-12-27.json](data/2026-12-27.json)
-- 今日夜班独立交付：无记录
+- 今日夜班独立交付：[cmdguard](https://github.com/uppercrusteve/cmdguard) · [gedcomcheck](https://github.com/uppercrusteve/gedcomcheck) · [runwaycalc](https://github.com/uppercrusteve/runwaycalc)
 
 ### Top picks
 
